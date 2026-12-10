@@ -1,0 +1,893 @@
+
+/* 1. GLOBAL FOUNDATION: BODY, IMAGES AND LINKS */
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #f7f8f3;
+    color: #333333;
+    line-height: 1.6;
+}
+
+img {
+    width: 100%;
+}
+
+a {
+    text-decoration: none;
+}
+
+
+/* 2. GLOBAL TYPOGRAPHY: HEADING COLOURS */
+
+h1 {
+    color: #8f6a20;
+}
+
+h2 {
+    color: #214d3d;
+}
+
+h3 {
+    color: #805b24;
+}
+
+
+/* 3. SITE HEADER AND NAVIGATION */
+
+header {
+    min-height: 40px;
+    background-color: #173f35;
+    color: white;
+    padding: 20px;
+}
+
+.header-container {
+    min-height: 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: white;
+    display: flex;
+    align-items: center;
+    flex-shrink: 0;
+}
+
+nav a {
+    color: white;
+    margin: 10px;
+}
+
+nav a:hover {
+    color: #f2d58a;
+}
+
+#menu-toggle {
+    display: none;
+}
+
+
+/* 4. BUTTONS */
+
+button,
+.btn {
+    background-color: #805b24;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    display: inline-block;
+    margin: 5px;
+    font-size: 15px;
+}
+
+button:hover,
+.btn:hover {
+    background-color: #63451b;
+}
+
+
+/* 5. HOMEPAGE: VIDEO HERO */
+
+.hero {
+    height: 500px;
+    position: relative;
+    background-color: #173f35;
+    text-align: center;
+    color: white;
+    overflow: hidden;
+}
+
+.hero video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+
+/* Dark overlay */
+
+.hero::before {
+    content: "";
+    background-color: rgba(0, 0, 0, 0.3);
+    z-index: 1;
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+}
+
+/* Homepage video text */
+
+.hero-content {
+    position: relative;
+    padding-top: 130px;
+    z-index: 2;
+}
+
+.hero-content h1 {
+    font-size: 55px;
+    color: #f2d58a;
+    margin: 10px;
+    text-shadow: 2px 2px 5px black;
+}
+
+.hero-content p {
+    font-size: 20px;
+    color: #ffffff;
+    text-shadow: 2px 2px 5px black;
+}
+
+
+/* 6. PAGE BANNERS */
+
+/* General page banner */
+
+.page-banner {
+    background-color: #214d3d;
+    color: white;
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.page-banner h1 {
+    font-size: 40px;
+    color: #f2d58a;
+}
+
+.page-banner p {
+    color: white;
+    font-size: 20px;
+}
+
+/* Attractions page banner */
+
+.attractions-banner {
+    background-image:
+        linear-gradient(
+            rgba(0, 0, 0, 0.55),
+            rgba(0, 0, 0, 0.55)
+        ),
+        url("../media/ella-rock.webp");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    padding: 80px 20px;
+}
+
+/* About Ella page banner */
+
+.about-banner {
+    background-image:
+        linear-gradient(
+            rgba(0, 0, 0, 0.55),
+            rgba(0, 0, 0, 0.55)
+        ),
+        url("../media/ella-landscape.webp");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    padding: 80px 20px;
+}
+
+/* Favourites page banner */
+
+.favourites-banner {
+    background-image:
+        linear-gradient(
+            rgba(0, 0, 0, 0.55),
+            rgba(0, 0, 0, 0.55)
+        ),
+        url("../media/nine-arch-bridge.webp");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    padding: 80px 20px;
+}
+
+/* Contact page banner */
+
+.contact-banner {
+    background-image:
+        linear-gradient(
+            rgba(0, 0, 0, 0.55),
+            rgba(0, 0, 0, 0.55)
+        ),
+        url("../media/ravana-falls.webp");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    padding: 80px 20px;
+}
+
+/* Banner headings and paragraph colours */
+
+.attractions-banner h1,
+.about-banner h1,
+.favourites-banner h1,
+.contact-banner h1 {
+    color: #f2d58a;
+    font-size: 40px;
+    text-shadow: 2px 2px 5px black;
+}
+
+.attractions-banner p,
+.about-banner p,
+.favourites-banner p,
+.contact-banner p {
+    color: white;
+    text-shadow: 2px 2px 5px black;
+}
+
+
+/* 7. SHARED PAGE CONTENT AND LAYOUT */
+
+/* Content sections */
+
+.section {
+    padding: 40px 6%;
+    text-align: center;
+}
+
+.section h2 {
+    color: #214d3d;
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+.section p {
+    color: #444444;
+}
+
+/* Attraction cards */
+
+.destination-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    margin-top: 25px;
+}
+
+.destination-card,
+.attraction-card {
+    background-color: white;
+    padding-bottom: 20px;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.destination-card img,
+.attraction-card img {
+    height: 200px;
+    object-fit: cover;
+}
+
+.destination-card h3,
+.attraction-card h3 {
+    color: #805b24;
+}
+
+.destination-card p,
+.attraction-card p {
+    padding: 0 12px;
+    color: #444444;
+}
+
+/* Search box */
+
+#search-input {
+    width: 70%;
+    padding: 12px;
+    margin: 15px;
+    border: 1px solid #cccccc;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+/* Category filter buttons */
+
+.filter-buttons {
+    margin: 20px;
+}
+
+
+/* 8. PAGE-SPECIFIC COMPONENTS */
+
+/* Favourites page */
+
+#favourites-list {
+    background-color: white;
+    padding: 20px;
+    margin: 20px auto;
+    max-width: 600px;
+}
+
+#favourite-count {
+    font-weight: bold;
+    color: #214d3d;
+}
+
+/* Favourite items */
+
+.favourite-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    padding: 15px;
+    margin: 10px 0;
+    background-color: #f7f8f3;
+    border: 1px solid #dddddd;
+    border-radius: 8px;
+}
+
+.favourite-item span {
+    font-size: 18px;
+    font-weight: bold;
+    color: #214d3d;
+}
+
+.favourite-item button {
+    background-color: #805b24;
+    color: white;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.favourite-item button:hover {
+    background-color: #63451b;
+}
+
+/* About page image */
+
+.about-image {
+    width: 80%;
+    height: 300px;
+    object-fit: cover;
+    margin: 20px;
+}
+
+/* Contact page */
+
+#contact-form {
+    background-color: white;
+    max-width: 550px;
+    margin: 20px auto;
+    padding: 25px;
+    text-align: left;
+}
+
+#contact-form label {
+    display: block;
+    margin-top: 15px;
+    color: #214d3d;
+    font-weight: bold;
+}
+
+#contact-form input,
+#contact-form textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    box-sizing: border-box;
+    border: 1px solid #cccccc;
+}
+
+#contact-form textarea {
+    height: 120px;
+}
+
+
+/* 9. SITE FOOTER */
+
+footer {
+    background-color: #173f35;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+footer p {
+    color: white;
+}
+
+footer a {
+    color: #f2d58a;
+}
+
+footer a:hover {
+    color: white;
+}
+
+
+/* 10. INTERACTION, ACCESSIBILITY AND DISPLAY MODES */
+
+/* Scroll effect */
+
+.reveal {
+    opacity: 0;
+    transition: 1s;
+}
+
+.reveal.active {
+    opacity: 1;
+}
+
+/* Keyboard accessibility */
+
+button:focus,
+a:focus,
+input:focus,
+textarea:focus {
+    outline: 2px solid orange;
+    outline-offset: 2px;
+}
+
+/* Back to the Top */
+
+#back-to-top {
+    display: none;
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    background-color: #805b24;
+    color: white;
+    border: none;
+    padding: 12px 18px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    z-index: 1000;
+}
+
+#back-to-top:hover {
+    background-color: #63451b;
+}
+
+/* Dark mode */
+
+body.dark-mode {
+    background-color: #222222;
+    color: #eeeeee;
+}
+
+body.dark-mode .section {
+    background-color: #222222;
+    color: #eeeeee;
+}
+
+body.dark-mode .destination-card,
+body.dark-mode .attraction-card,
+body.dark-mode #contact-form {
+    background-color: #333333;
+    color: #ffffff;
+}
+
+body.dark-mode h2,
+body.dark-mode h3 {
+    color: #f2d58a;
+}
+
+body.dark-mode input,
+body.dark-mode textarea {
+    background-color: #444444;
+    color: #ffffff;
+    border: 1px solid #777777;
+}
+
+body.dark-mode p {
+    color: #ffffff;
+}
+
+body.dark-mode input::placeholder,
+body.dark-mode textarea::placeholder {
+    color: #cccccc;
+    opacity: 1;
+}
+
+
+/* 11. RESPONSIVE LAYOUT: TABLET AND MOBILE */
+
+/* Tablet view */
+
+@media screen and (max-width: 900px) {
+
+    .destination-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+/* Mobile view */
+
+@media screen and (max-width: 600px) {
+
+    /* Header */
+
+    header {
+        padding: 10px 15px;
+    }
+
+    .header-container {
+        min-height: 70px;
+        height: auto;
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    nav {
+        display: none;
+        width: 100%;
+        text-align: center;
+    }
+
+    nav.show {
+        display: block;
+    }
+
+    nav a {
+        display: block;
+        margin: 10px;
+    }
+
+    #menu-toggle {
+        display: block;
+    }
+
+    /* Attraction cards */
+
+    .destination-grid {
+        grid-template-columns: 1fr;
+    }
+
+    /* Homepage video */
+
+    .hero {
+        height: 400px;
+    }
+
+    .hero-content {
+        padding-top: 100px;
+    }
+
+    .hero-content h1 {
+        font-size: 38px;
+    }
+
+    .hero-content p {
+        font-size: 16px;
+    }
+
+    /* All page banners */
+
+    .page-banner {
+        padding: 40px 15px;
+    }
+
+    .page-banner h1 {
+        font-size: 30px;
+    }
+
+    .attractions-banner,
+    .about-banner,
+    .favourites-banner,
+    .contact-banner {
+        padding: 60px 15px;
+    }
+
+    /* Content */
+
+    .section {
+        padding: 30px 15px;
+    }
+
+    /* Search */
+
+    #search-input {
+        width: 90%;
+        box-sizing: border-box;
+    }
+
+    /* About image */
+
+    .about-image {
+        width: 100%;
+        height: auto;
+        margin: 10px 0;
+    }
+
+    /* Favourite items */
+
+    .favourite-item {
+        flex-direction: column;
+    }
+
+    .favourite-item button {
+        width: 100%;
+    }
+
+}
+
+
+/* 12. ATTRACTION DETAIL PAGES */
+
+.detail-banner {
+    background-image:
+        linear-gradient(
+            rgba(0, 0, 0, 0.55),
+            rgba(0, 0, 0, 0.55)
+        ),
+        url("../media/nine-arch-bridge.webp");
+
+    background-size: cover;
+    background-position: center;
+    text-align: center;
+    padding: 100px 20px;
+    color: white;
+}
+
+.detail-banner h1 {
+    color: #f2d58a;
+    font-size: 45px;
+    text-shadow: 2px 2px 5px black;
+}
+
+.detail-banner p {
+    color: white;
+    font-size: 20px;
+    text-shadow: 2px 2px 5px black;
+}
+
+.detail-image {
+    width: 85%;
+    max-height: 450px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 25px;
+}
+
+.detail-information {
+    background-color: white;
+    max-width: 850px;
+    margin: 30px auto;
+    padding: 25px;
+    border-radius: 8px;
+    text-align: left;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.detail-information h2 {
+    color: #214d3d;
+}
+
+.detail-information input {
+    display: block;
+    width: 100%;
+    max-width: 250px;
+    padding: 12px;
+    margin: 8px 0 18px;
+}
+
+.detail-buttons {
+    margin: 30px;
+}
+
+body.dark-mode .detail-information {
+    background-color: #333333;
+    color: white;
+}
+
+body.dark-mode .detail-information h2,
+body.dark-mode .detail-information h3 {
+    color: #f2d58a;
+}
+
+/* Attraction detail mobile layout */
+
+@media screen and (max-width: 600px) {
+
+    .detail-banner {
+        padding: 60px 15px;
+    }
+
+    .detail-banner h1 {
+        font-size: 32px;
+    }
+
+    .detail-image {
+        width: 100%;
+        height: auto;
+    }
+
+    .detail-information {
+        padding: 15px;
+        margin: 20px 10px;
+    }
+
+    .detail-buttons {
+        display: flex;
+        flex-direction: column;
+        margin: 20px 10px;
+    }
+
+}
+
+
+/* Attraction-specific banner background images */
+
+.nine-arch-banner {
+    background-image: url("../media/nine-arch-bridge.webp");
+}
+
+.little-adams-banner {
+    background-image: url("../media/little-adams-peak.webp");
+}
+
+.ravana-falls-banner {
+    background-image: url("../media/ravana-falls.webp");
+}
+
+.ella-rock-banner {
+    background-image: url("../media/ella-rock.webp");
+}
+
+.diyaluma-banner {
+    background-image: url("../media/diyaluma-falls.webp");
+}
+
+.ravana-cave-banner {
+    background-image: url("../media/ravana-cave.webp");
+}
+
+
+/* 13. ABOUT ELLA: TEXT AND VIDEO LAYOUT */
+
+.about-main-layout {
+    display: flex;
+    align-items: stretch;
+    gap: 35px;
+    margin-top: 25px;
+}
+
+.about-all-text {
+    flex: 1;
+}
+
+.about-text-section {
+    margin-bottom: 35px;
+}
+
+.about-text-section h2 {
+    margin-bottom: 15px;
+}
+
+.about-text-section p {
+    font-size: 17px;
+    line-height: 1.8;
+    margin-bottom: 15px;
+}
+
+/* About page: right-side video */
+
+.about-full-image {
+    flex: 0 0 38%;
+}
+
+.about-full-image video {
+    width: 100%;
+    height: 100%;
+    min-height: 750px;
+    object-fit: cover;
+    border-radius: 12px;
+    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.2);
+}
+
+/* About page: mobile layout */
+
+@media screen and (max-width: 768px) {
+
+    .about-main-layout {
+        flex-direction: column;
+    }
+
+    .about-full-image {
+        width: 100%;
+    }
+
+    .about-full-image video {
+        width: 100%;
+        height: 400px;
+        min-height: 400px;
+    }
+
+}
+
+
+/* 14. BRANDING IMAGES: HEADER LOGO AND HERO WORDING */
+
+/* Website logo */
+
+.logo-image {
+    width: 260px;
+    height: 95px;
+    object-fit: contain;
+    padding-left: 20px;
+    transform: scale(1.15);
+}
+
+/* Mobile logo */
+
+@media screen and (max-width: 768px) {
+
+    .header-container {
+        min-height: 70px;
+        height: auto;
+    }
+
+    .logo-image {
+        width: 190px;
+        height: 80px;
+        padding: 0;
+        transform: none;
+    }
+
+}
+
+/* Hero wording image */
+
+.hero-logo {
+    width: 450px;
+    max-width: 90%;
+    height: auto;
+    object-fit: contain;
+    display: block;
+    margin: 15px auto;
+}
+
+/* Mobile hero wording */
+
+@media screen and (max-width: 768px) {
+
+    .hero-logo {
+        width: 300px;
+        max-width: 90%;
+    }
+
+}
