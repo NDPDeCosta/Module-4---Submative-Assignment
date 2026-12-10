@@ -1,0 +1,307 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Attractions in Ella | Discover Ella</title>
+
+    <meta name="description" content="Explore the best attractions in Ella, Sri Lanka, including Nine Arch Bridge, Little Adam's Peak, Ravana Falls, Ella Rock, Diyaluma Falls and Ravana Cave.">
+
+    <link rel="stylesheet" href="../css/style.css">
+
+    <script src="../js/script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <div id="header"></div>
+
+
+    <!-- PAGE BANNER -->
+    <section class="page-banner attractions-banner">
+
+        <h1>Explore Ella Attractions</h1>
+
+        <p>Discover the breathtaking beauty and unforgettable places of Ella</p>
+
+    </section>
+
+
+    <!-- ATTRACTIONS SECTION -->
+    <section class="section">
+
+        <h2>Discover Amazing Places</h2>
+
+        <p>
+            Explore our selected attractions and find your favourite
+            places to visit in Ella and its surrounding areas.
+        </p>
+
+
+        <!-- SEARCH BOX -->
+        <input
+            type="text"
+            id="search-input"
+            placeholder="Search attractions..."
+            onkeyup="searchPlaces()"
+            aria-label="Search attractions"
+        >
+
+
+        <!-- CATEGORY FILTERS -->
+        <div class="filter-buttons">
+
+            <button type="button" onclick="filterPlaces('all')">
+                All Places
+            </button>
+
+            <button type="button" onclick="filterPlaces('nature')">
+                Nature
+            </button>
+
+            <button type="button" onclick="filterPlaces('adventure')">
+                Adventure
+            </button>
+
+            <button type="button" onclick="filterPlaces('landmark')">
+                Landmarks
+            </button>
+
+        </div>
+
+
+        <!-- ATTRACTION CARDS -->
+        <div class="destination-grid">
+
+
+            <!-- 1. NINE ARCH BRIDGE -->
+            <div class="attraction-card" data-category="landmark">
+
+                <img
+                    src="../media/nine-arch-bridge.webp"
+                    alt="Famous Nine Arch Bridge surrounded by green forest in Ella" loading="lazy">
+
+                <h3>Nine Arch Bridge</h3>
+
+                <p>
+                    Visit the famous stone railway bridge surrounded
+                    by lush green hills and beautiful tea plantations.
+                </p>
+
+                <button type="button" onclick="addFavourite('nine-arch-bridge')">
+                    Add to Favourites
+                </button>
+
+                <button type="button" onclick="window.location.href='nine-arch-bridge.html'">
+                    Read More
+                </button>
+
+                <div id="bridge-details" style="display:none;">
+
+                    <p>
+                        The Nine Arch Bridge is one of Ella's most
+                        photographed attractions. It is famous for
+                        its beautiful architecture and scenic railway
+                        surroundings.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <!-- 2. LITTLE ADAM'S PEAK -->
+            <div class="attraction-card" data-category="adventure">
+
+                <img
+                    src="../media/little-adams-peak.webp"
+                    alt="Mountain views from Little Adam's Peak in Ella" loading="lazy">
+
+                <h3>Little Adam's Peak</h3>
+
+                <p>
+                    Enjoy a scenic hiking experience with breathtaking
+                    views of mountains, valleys and tea plantations.
+                </p>
+
+                <button type="button" onclick="addFavourite('little-adams-peak')">
+                    Add to Favourites
+                </button>
+
+                <button onclick="window.location.href='little-adams-peak.html'">
+                    View Details
+                </button>
+
+                <div id="peak-details" style="display:none;">
+
+                    <p>
+                        Little Adam's Peak is a popular hiking destination
+                        offering beautiful panoramic views of Ella's
+                        surrounding mountains and valleys.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <!-- 3. RAVANA FALLS -->
+            <div class="attraction-card" data-category="nature">
+
+                <img
+                    src="../media/ravana-falls.webp"
+                    alt="Beautiful Ravana Falls cascading down a rocky mountain" loading="lazy">
+
+                <h3>Ravana Falls</h3>
+
+                <p>
+                    Experience one of Sri Lanka's most beautiful
+                    waterfalls surrounded by natural mountain scenery.
+                </p>
+
+                <button type="button" onclick="addFavourite('ravana-falls')">
+                    Add to Favourites
+                </button>
+
+                <button type="button" onclick="window.location.href='ravana-falls.html'">
+                    View Details
+                </button>
+
+                <div id="falls-details" style="display:none;">
+
+                    <p>
+                        Ravana Falls is a popular natural attraction
+                        near Ella. The waterfall is associated with
+                        the legendary story of King Ravana.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <!-- 4. ELLA ROCK -->
+            <div class="attraction-card" data-category="adventure">
+
+                <img
+                    src="../media/ella-rock.webp"
+                    alt="Spectacular mountain scenery from Ella Rock" loading="lazy">
+
+                <h3>Ella Rock</h3>
+
+                <p>
+                    Challenge yourself with an exciting hike and
+                    experience spectacular views across the mountains.
+                </p>
+
+                <button type="button" onclick="addFavourite('ella-rock')">
+                    Add to Favourites
+                </button>
+
+                <button type="button" onclick="window.location.href='ella-rock.html'">
+                    View Details
+                </button>
+
+                <div id="rock-details" style="display:none;">
+
+                    <p>
+                        Ella Rock is a well-known hiking destination
+                        offering impressive views of the surrounding
+                        countryside and mountain landscape.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <!-- 5. DIYALUMA FALLS -->
+            <div class="attraction-card" data-category="nature">
+
+                <img
+                    src="../media/diyaluma-falls.webp"
+                    alt="Diyaluma Falls, Sri Lanka's second-highest waterfall" loading="lazy">
+
+                <h3>Diyaluma Falls</h3>
+
+                <p>
+                    Discover Sri Lanka's second-highest waterfall,
+                    famous for its spectacular cascading water
+                    and natural pools.
+                </p>
+
+                <button type="button" onclick="addFavourite('diyaluma-falls')">
+                    Add to Favourites
+                </button>
+
+                <button type="button" onclick="window.location.href='diyaluma-falls.html'">
+                    View Details
+                </button>
+
+                <div id="diyaluma-details" style="display:none;">
+
+                    <p>
+                        Diyaluma Falls is a spectacular waterfall
+                        near Koslanda. Visitors can enjoy breathtaking
+                        views, natural pools and beautiful mountain
+                        scenery.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <!-- 6. RAVANA CAVE -->
+            <div class="attraction-card" data-category="landmark">
+
+                <img
+                    src="../media/ravana-cave.webp"
+                    alt="Historic Ravana Cave near Ella, Sri Lanka" loading="lazy">
+
+                <h3>Ravana Cave</h3>
+
+                <p>
+                    Explore a historic cave associated with the
+                    legendary story of King Ravana and Sri Lankan
+                    folklore.
+                </p>
+
+                <button type="button" onclick="addFavourite('ravana-cave')">
+                    Add to Favourites
+                </button>
+
+                <button type="button" onclick="window.location.href='ravana-cave.html'">
+                    View Details
+                </button>
+
+                <div id="cave-details" style="display:none;">
+
+                    <p>
+                        Ravana Cave is a historic attraction near Ella.
+                        It is associated with local legends about
+                        King Ravana and offers visitors an interesting
+                        glimpse into the area's folklore.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+    <div id="footer"></div>
+
+
+</body>
+
+</html>

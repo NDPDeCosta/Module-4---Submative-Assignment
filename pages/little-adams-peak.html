@@ -1,0 +1,147 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Little Adam's Peak | Discover Ella</title>
+
+    <meta name="description"
+        content="Discover Little Adam's Peak in Ella, Sri Lanka. Explore visitor information, hiking details, estimated entrance fees and travel tips.">
+
+    <link rel="stylesheet" href="../css/style.css">
+
+    <script src="../js/script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <div id="header"></div>
+
+    <!-- ATTRACTION BANNER -->
+    <section class="detail-banner little-adams-banner">
+
+        <h1>Little Adam's Peak</h1>
+
+        <p>Experience breathtaking mountain views in Ella</p>
+
+    </section>
+
+    <!-- MAIN CONTENT -->
+    <section class="section">
+
+        <h2>About Little Adam's Peak</h2>
+
+        <p>
+            Little Adam's Peak is one of the most popular hiking
+            attractions in Ella, Sri Lanka. It is famous for its
+            beautiful mountain scenery and panoramic views of
+            the surrounding valleys.
+        </p>
+
+        <p>
+            The mountain is named after the much larger Adam's Peak
+            because of its similar shape. However, the hike is
+            considerably shorter and easier.
+        </p>
+
+        <p>
+            Visitors can enjoy green tea plantations, fresh mountain
+            air and stunning views from the summit.
+        </p>
+
+        <!-- VISITOR INFORMATION -->
+        <div class="detail-information">
+
+            <h2>Visitor Information</h2>
+
+            <p><strong>Location:</strong> Ella, Sri Lanka</p>
+
+            <p><strong>Address:</strong> Near Ella Flower Garden Resort,
+                Passara Road, Ella, Sri Lanka.</p>
+
+            <p><strong>Opening hours:</strong> Generally visited
+                during daylight hours.</p>
+
+            <p><strong>Recommended visiting time:</strong> 1–2 hours</p>
+
+            <p><strong>Best time to visit:</strong> Early morning
+                or late afternoon.</p>
+
+            <p><strong>Difficulty:</strong> Easy to moderate hike.</p>
+
+        </div>
+
+        
+        <!-- COST CALCULATOR -->
+        <div class="detail-information" id="cost-calculator"
+            data-adult-fee="5" data-child-fee="2">
+
+            <h2>Estimate Your Visit Cost</h2>
+
+            <p>Enter the number of adults and children to calculate your estimated group cost.</p>
+
+            <p><strong>Adult entrance fee:</strong> $5 USD</p>
+            <p><strong>Child entrance fee:</strong> $2 USD</p>
+
+            <label for="visitor-adults">Number of Adults:</label>
+            <input type="number" id="visitor-adults"
+                min="0" value="0" oninput="calculateCost()">
+
+            <label for="visitor-children">Number of Children:</label>
+            <input type="number" id="visitor-children"
+                min="0" value="0" oninput="calculateCost()">
+
+            <h3 id="total-cost">Estimated Total: $0.00 USD</h3>
+
+            <button type="button" class="btn" onclick="bookNow()">
+                Book Now
+            </button>
+
+            <p>Note: These are demonstration prices for this website assignment,
+            not confirmed official admission fees.</p>
+
+        </div>
+
+
+        <!-- VISITOR TIPS -->
+        <div class="detail-information">
+
+            <h2>Visitor Tips</h2>
+
+            <ul>
+                <li>Wear comfortable walking shoes.</li>
+                <li>Carry drinking water.</li>
+                <li>Start your hike early to avoid strong sunlight.</li>
+                <li>Take your camera to capture the mountain views.</li>
+                <li>Be careful on slippery paths during rainy weather.</li>
+                <li>Take your rubbish with you.</li>
+            </ul>
+
+        </div>
+
+        <!-- BUTTONS -->
+        <div class="detail-buttons">
+
+            <button type="button"
+                onclick="addFavourite('little-adams-peak')">
+                Add to Favourites
+            </button>
+
+            <a href="attractions.html" class="btn">
+                Back to Attractions
+            </a>
+
+        </div>
+
+    </section>
+
+    <!-- FOOTER -->
+    <div id="footer"></div>
+
+</body>
+
+</html>

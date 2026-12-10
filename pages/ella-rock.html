@@ -1,0 +1,201 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Ella Rock | Discover Ella</title>
+
+    <meta name="description"
+        content="Discover Ella Rock in Sri Lanka. Explore hiking information, location, estimated entrance fees and visitor tips.">
+
+    <link rel="stylesheet" href="../css/style.css">
+
+    <script src="../js/script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <div id="header"></div>
+
+    <!-- ATTRACTION BANNER -->
+    <section class="detail-banner ella-rock-banner">
+
+        <h1>Ella Rock</h1>
+
+        <p>Challenge yourself and enjoy breathtaking mountain views</p>
+
+    </section>
+
+    <!-- MAIN CONTENT -->
+    <section class="section">
+
+        <h2>About Ella Rock</h2>
+
+        <p>
+            Ella Rock is one of the most impressive hiking
+            destinations in Ella, Sri Lanka. It is famous for
+            its dramatic mountain views, green tea plantations
+            and beautiful natural surroundings.
+        </p>
+
+        <p>
+            The hiking trail takes visitors through railway
+            surroundings, tea plantations, grasslands and
+            eucalyptus forests before reaching the summit.
+        </p>
+
+        <p>
+            From the top, visitors can enjoy panoramic views
+            of Ella Gap, surrounding mountains and the
+            beautiful countryside.
+        </p>
+
+        <p>
+            Ella Rock is generally considered more challenging
+            than Little Adam's Peak because of its longer route
+            and steep sections.
+        </p>
+
+        <!-- VISITOR INFORMATION -->
+        <div class="detail-information">
+
+            <h2>Visitor Information</h2>
+
+            <p><strong>Location:</strong> Ella, Badulla District,
+                Sri Lanka.</p>
+
+            <p><strong>Starting point:</strong> Ella Railway Station.
+                The route continues towards Kithal Ella Station.</p>
+
+            <p><strong>Address:</strong> Ella Rock hiking trail,
+                Ella, Uva Province, Sri Lanka.</p>
+
+            <p><strong>Opening hours:</strong> Best visited during
+                daylight hours. Start early in the morning.</p>
+
+            <p><strong>Recommended visiting time:</strong>
+                Approximately 3–4 hours for the return hike.</p>
+
+            <p><strong>Hiking distance:</strong> Approximately
+                10 km return from Ella Railway Station.</p>
+
+            <p><strong>Difficulty:</strong> Moderate. Some sections
+                are steep and uneven.</p>
+
+            <p><strong>Best time to visit:</strong> Early morning
+                for clearer views and cooler weather.</p>
+
+        </div>
+
+        <!-- COST CALCULATOR -->
+        <div class="detail-information"
+             id="cost-calculator"
+             data-adult-fee="15"
+             data-child-fee="7">
+
+            <h2>Estimate Your Visit Cost</h2>
+
+            <p>
+                Enter the number of adults and children to calculate
+                your estimated group cost in US Dollars.
+            </p>
+
+            <p><strong>Adult entrance fee:</strong> $15 USD</p>
+
+            <p><strong>Child entrance fee:</strong> $7 USD</p>
+
+            <label for="visitor-adults">Number of Adults:</label>
+
+            <input
+                type="number"
+                id="visitor-adults"
+                min="0"
+                value="0"
+                oninput="calculateCost()"
+            >
+
+            <label for="visitor-children">Number of Children:</label>
+
+            <input
+                type="number"
+                id="visitor-children"
+                min="0"
+                value="0"
+                oninput="calculateCost()"
+            >
+
+            <h3 id="total-cost">
+                Estimated Total: $0.00 USD
+            </h3>
+
+            <button type="button" class="btn" onclick="bookNow()">
+                Book Now
+            </button>
+
+            <p>
+                Note: These are demonstration prices for this website
+                assignment and are not confirmed official admission
+                fees. Guide charges, transport and other optional
+                costs are excluded.
+            </p>
+
+        </div>
+
+        <!-- VISITOR TIPS -->
+        <div class="detail-information">
+
+            <h2>Visitor Tips</h2>
+
+            <ul>
+
+                <li>Start your hike early in the morning.</li>
+
+                <li>Wear comfortable hiking shoes with good grip.</li>
+
+                <li>Carry enough drinking water.</li>
+
+                <li>Take snacks and basic first-aid supplies.</li>
+
+                <li>Download an offline map before starting the hike.</li>
+
+                <li>Consider hiring a local guide if you are unfamiliar
+                    with the route.</li>
+
+                <li>Be careful on steep and slippery sections,
+                    especially after rain.</li>
+
+                <li>When walking near railway tracks, stay alert
+                    for trains and move well clear when one approaches.</li>
+
+                <li>Take all rubbish back with you.</li>
+
+            </ul>
+
+        </div>
+
+        <!-- BUTTONS -->
+        <div class="detail-buttons">
+
+            <button type="button"
+                onclick="addFavourite('ella-rock')">
+                Add to Favourites
+            </button>
+
+            <a href="attractions.html" class="btn">
+                Back to Attractions
+            </a>
+
+        </div>
+
+    </section>
+
+    <!-- FOOTER -->
+    <div id="footer"></div>
+
+</body>
+
+</html>

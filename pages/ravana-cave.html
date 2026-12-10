@@ -1,0 +1,192 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Ravana Cave | Discover Ella</title>
+
+    <meta name="description"
+        content="Discover Ravana Cave in Ella, Sri Lanka. Explore its history, location, visitor information, estimated entrance fees and travel tips.">
+
+    <link rel="stylesheet" href="../css/style.css">
+
+    <script src="../js/script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <div id="header"></div>
+
+    <!-- ATTRACTION BANNER -->
+    <section class="detail-banner ravana-cave-banner">
+
+        <h1>Ravana Cave</h1>
+
+        <p>Explore the legendary cave surrounded by the mountains of Ella</p>
+
+    </section>
+
+    <!-- MAIN CONTENT -->
+    <section class="section">
+
+        <h2>About Ravana Cave</h2>
+
+        <p>
+            Ravana Cave is a historical and cultural attraction
+            located near Ella, Sri Lanka. It is associated with
+            the local legends surrounding King Ravana and the
+            ancient Ramayana epic.
+        </p>
+
+        <p>
+            According to local tradition, the cave is connected
+            with the story of Princess Sita. These legends have
+            made the cave an interesting destination for visitors
+            interested in Sri Lankan folklore and history.
+        </p>
+
+        <p>
+            The cave is situated on a rocky hillside and requires
+            visitors to climb a series of steps to reach the entrance.
+            The surrounding area offers beautiful natural scenery.
+        </p>
+
+        <p>
+            Ravana Cave is a popular attraction for visitors who
+            enjoy exploring cultural sites and discovering the
+            stories associated with the Ella region.
+        </p>
+
+        <!-- VISITOR INFORMATION -->
+        <div class="detail-information">
+
+            <h2>Visitor Information</h2>
+
+            <p><strong>Location:</strong> Near Ella,
+                Uva Province, Sri Lanka.</p>
+
+            <p><strong>Address:</strong> Ravana Cave,
+                Ella, Sri Lanka.</p>
+
+            <p><strong>Opening hours:</strong> Check locally
+                before visiting. Opening times may vary.</p>
+
+            <p><strong>Recommended visiting time:</strong>
+                1–2 hours.</p>
+
+            <p><strong>Best time to visit:</strong> Morning
+                or early afternoon.</p>
+
+            <p><strong>Access:</strong> Visitors must climb
+                steps to reach the cave.</p>
+
+            <p><strong>Difficulty:</strong> Moderate because
+                of the steps and uneven surfaces.</p>
+
+        </div>
+
+        <!-- COST CALCULATOR -->
+        <div class="detail-information"
+             id="cost-calculator"
+             data-adult-fee="6"
+             data-child-fee="3">
+
+            <h2>Estimate Your Visit Cost</h2>
+
+            <p>
+                Enter the number of adults and children to calculate
+                your estimated group cost in US Dollars.
+            </p>
+
+            <p><strong>Adult entrance fee:</strong> $6 USD</p>
+
+            <p><strong>Child entrance fee:</strong> $3 USD</p>
+
+            <label for="visitor-adults">Number of Adults:</label>
+
+            <input
+                type="number"
+                id="visitor-adults"
+                min="0"
+                value="0"
+                oninput="calculateCost()"
+            >
+
+            <label for="visitor-children">Number of Children:</label>
+
+            <input
+                type="number"
+                id="visitor-children"
+                min="0"
+                value="0"
+                oninput="calculateCost()"
+            >
+
+            <h3 id="total-cost">
+                Estimated Total: $0.00 USD
+            </h3>
+
+            <p>
+                Note: These are demonstration prices for this website
+                assignment and are not confirmed official admission
+                fees. Transport and other optional costs are excluded.
+            </p>
+
+        </div>
+
+        <!-- VISITOR TIPS -->
+        <div class="detail-information">
+
+            <h2>Visitor Tips</h2>
+
+            <ul>
+
+                <li>Wear comfortable walking shoes.</li>
+
+                <li>Be prepared to climb steps to reach the cave.</li>
+
+                <li>Carry drinking water.</li>
+
+                <li>Use extra care on wet and slippery steps.</li>
+
+                <li>Carry a small torch if lighting inside
+                    the cave is limited.</li>
+
+                <li>Follow local instructions and safety signs.</li>
+
+                <li>Avoid touching or damaging the natural
+                    cave formations.</li>
+
+                <li>Keep the area clean and take your rubbish
+                    with you.</li>
+
+            </ul>
+
+        </div>
+
+        <!-- BUTTONS -->
+        <div class="detail-buttons">
+
+            <button type="button"
+                onclick="addFavourite('ravana-cave')">
+                Add to Favourites
+            </button>
+
+            <a href="attractions.html" class="btn">
+                Back to Attractions
+            </a>
+
+        </div>
+
+    </section>
+
+    <!-- FOOTER -->
+    <div id="footer"></div>
+
+</body>
+
+</html>

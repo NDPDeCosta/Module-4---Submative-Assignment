@@ -1,0 +1,177 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Ravana Falls | Discover Ella</title>
+
+    <meta name="description"
+        content="Discover Ravana Falls in Ella, Sri Lanka. Explore visitor information, location, estimated entrance fees and travel tips.">
+
+    <link rel="stylesheet" href="../css/style.css">
+
+    <script src="../js/script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <div id="header"></div>
+
+    <!-- ATTRACTION BANNER -->
+    <section class="detail-banner ravana-falls-banner">
+
+        <h1>Ravana Falls</h1>
+
+        <p>Experience the natural beauty of one of Sri Lanka's famous waterfalls</p>
+
+    </section>
+
+    <!-- MAIN CONTENT -->
+    <section class="section">
+
+        <h2>About Ravana Falls</h2>
+
+        <p>
+            Ravana Falls is one of the most popular natural attractions
+            in Ella, Sri Lanka. It is a beautiful waterfall surrounded
+            by rocky hills and green vegetation.
+        </p>
+
+        <p>
+            The waterfall is approximately 25 metres high and consists
+            of several cascading sections. It is particularly impressive
+            during the rainy season when the water flow increases.
+        </p>
+
+        <p>
+            The waterfall is named after King Ravana from the
+            Ramayana epic. According to local legend, Ravana
+            hid Princess Sita in a cave in this area.
+        </p>
+
+        <!-- VISITOR INFORMATION -->
+        <div class="detail-information">
+
+            <h2>Visitor Information</h2>
+
+            <p><strong>Location:</strong> Ella, Uva Province, Sri Lanka</p>
+
+            <p><strong>Address:</strong> Ella–Wellawaya Road (A23),
+                approximately 6 km south of Ella town.</p>
+
+            <p><strong>Opening hours:</strong> The roadside
+                viewing area can generally be visited during daylight.
+                There are no confirmed fixed opening hours.</p>
+
+            <p><strong>Recommended visiting time:</strong> 30 minutes
+                to 1 hour.</p>
+
+            <p><strong>Best time to visit:</strong> During or shortly
+                after the rainy season when the waterfall is stronger.</p>
+
+            <p><strong>Activity level:</strong> Easy sightseeing.</p>
+
+        </div>
+
+        <!-- COST CALCULATOR -->
+        <div class="detail-information" id="cost-calculator"
+             data-adult-fee="8" data-child-fee="4">
+
+            <h2>Estimate Your Visit Cost</h2>
+
+            <p>
+                Enter the number of adults and children to calculate
+                your estimated group entrance cost in US Dollars.
+            </p>
+
+            <p><strong>Adult entrance fee:</strong> $8 USD</p>
+
+            <p><strong>Child entrance fee:</strong> $4 USD</p>
+
+            <label for="visitor-adults">Number of Adults:</label>
+
+            <input
+                type="number"
+                id="visitor-adults"
+                min="0"
+                value="0"
+                oninput="calculateCost()"
+            >
+
+            <label for="visitor-children">Number of Children:</label>
+
+            <input
+                type="number"
+                id="visitor-children"
+                min="0"
+                value="0"
+                oninput="calculateCost()"
+            >
+
+            <h3 id="total-cost">
+                Estimated Total: $0.00 USD
+            </h3>
+
+            <button type="button" class="btn" onclick="bookNow()">
+                Book Now
+            </button>
+
+            <p>
+                Note: These are demonstration prices for this website
+                assignment and are not confirmed official admission fees.
+                Transport and other optional costs are excluded.
+            </p>
+
+        </div>
+
+        <!-- VISITOR TIPS -->
+        <div class="detail-information">
+
+            <h2>Visitor Tips</h2>
+
+            <ul>
+                <li>Wear comfortable shoes with a good grip.</li>
+
+                <li>Carry drinking water.</li>
+
+                <li>Be careful because the rocks can be very slippery.</li>
+
+                <li>Avoid climbing the waterfall.</li>
+
+                <li>Keep children away from dangerous water areas.</li>
+
+                <li>Do not swim when water conditions are unsafe.</li>
+
+                <li>Take photographs from safe viewing areas.</li>
+
+                <li>Keep the surrounding environment clean.</li>
+            </ul>
+
+        </div>
+
+        <!-- BUTTONS -->
+        <div class="detail-buttons">
+
+            <button type="button"
+                onclick="addFavourite('ravana-falls')">
+                Add to Favourites
+            </button>
+
+            <a href="attractions.html" class="btn">
+                Back to Attractions
+            </a>
+
+        </div>
+
+    </section>
+
+    <!-- FOOTER -->
+    <div id="footer"></div>
+
+</body>
+
+</html>
